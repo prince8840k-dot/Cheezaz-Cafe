@@ -88,19 +88,24 @@ export function CheeseMark({ className = 'w-5 h-5' }: { className?: string }) {
   );
 }
 
-/** Hand-drawn ink music note doodle. */
-export function MusicNoteDoodle({ className = 'w-8 h-8' }: { className?: string }) {
+/** Hand-drawn crescent moon & stars doodle echoing late-night 4 AM hours. */
+export function MoonStarDoodle({ className = 'w-10 h-10' }: { className?: string }) {
   return (
-    <svg viewBox="0 0 40 40" fill="none" className={className} aria-hidden="true">
+    <svg viewBox="0 0 44 44" fill="none" className={className} aria-hidden="true">
       <path
-        d="M15 29V11L32 7V24"
+        d="M27.5 8.5C21.5 9.2 16.8 14.3 16.8 20.5C16.8 27.2 22.2 32.6 28.9 32.6C31.5 32.6 33.9 31.8 35.8 30.4C33.4 35.2 28.4 38.5 22.6 38.5C14.5 38.5 8 32 8 23.9C8 15.9 14.4 9.4 22.4 9.3C24.2 9.3 25.9 9 27.5 8.5Z"
+        fill="#FFF8EC"
         stroke="#1B1613"
-        strokeWidth="3"
-        strokeLinecap="round"
+        strokeWidth="2.6"
         strokeLinejoin="round"
       />
-      <ellipse cx="11" cy="30" rx="5.5" ry="4" transform="rotate(-14 11 30)" fill="#EB4A1B" stroke="#1B1613" strokeWidth="2.4" />
-      <ellipse cx="28" cy="25.5" rx="5.5" ry="4" transform="rotate(-14 28 25.5)" fill="#F6BD23" stroke="#1B1613" strokeWidth="2.4" />
+      <path
+        d="M32 6L33.4 10.2L37.5 11.5L33.4 12.8L32 17L30.6 12.8L26.5 11.5L30.6 10.2L32 6Z"
+        fill="#EB4A1B"
+        stroke="#1B1613"
+        strokeWidth="1.8"
+        strokeLinejoin="round"
+      />
     </svg>
   );
 }
@@ -211,6 +216,276 @@ export function ChiliDoodle({ className = 'w-8 h-8' }: { className?: string }) {
       />
     </svg>
   );
+}
+
+/**
+ * Neo-pop screenprint poster illustration for the right-side tilted collage card:
+ * crescent moon, stars, UNO/Jenga game accents, steaming kulhad chai & melting cheese drips.
+ */
+export function LateNightVibePoster() {
+  return (
+    <svg
+      viewBox="0 0 360 480"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+      className="w-full aspect-[3/4] block"
+      role="img"
+      aria-label="Late-night cafe poster with crescent moon, stacked Jenga blocks, playing cards, steaming kulhad chai, and melting cheese waves"
+    >
+      {/* Background espresso ink night sky */}
+      <rect width="360" height="480" fill="#1B1613" />
+
+      {/* Melted cheese wave dripping from top */}
+      <path
+        d="M0 0H360V88C334 88 326 128 298 128C272 128 264 76 236 76C208 76 196 144 166 144C136 144 128 84 98 84C68 84 62 122 36 122C16 122 10 98 0 92V0Z"
+        fill="#F6BD23"
+      />
+      <path
+        d="M0 92C10 98 16 122 36 122C62 122 68 84 98 84C128 84 136 144 166 144C196 144 208 76 236 76C264 76 272 128 298 128C326 128 334 88 360 88"
+        stroke="#1B1613"
+        strokeWidth="5"
+      />
+
+      {/* Big cheese badge at top */}
+      <text
+        x="180"
+        y="52"
+        textAnchor="middle"
+        fill="#1B1613"
+        fontFamily="Archivo Black, sans-serif"
+        fontSize="26"
+        letterSpacing="1"
+      >
+        OPEN TILL 4 AM
+      </text>
+
+      {/* Moon & twinkling stars */}
+      <path
+        d="M118 165C92 170 76 194 80 220C84 246 108 264 134 260C144 258 153 254 160 247C149 270 124 285 96 281C61 276 37 244 42 209C47 175 78 151 113 156C115 156 117 157 118 165Z"
+        fill="#FFF8EC"
+        stroke="#F6BD23"
+        strokeWidth="3.5"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M168 172L173 185L186 190L173 195L168 208L163 195L150 190L163 185L168 172Z"
+        fill="#EB4A1B"
+      />
+      <circle cx="58" cy="148" r="4" fill="#F6BD23" />
+      <circle cx="292" cy="158" r="5" fill="#FFF8EC" />
+      <circle cx="318" cy="196" r="3.5" fill="#F6BD23" />
+
+      {/* Stacked Jenga-style wooden block tower */}
+      <g transform="translate(212, 180)">
+        <rect x="0" y="96" width="96" height="22" rx="4" fill="#FCE28B" stroke="#FFF8EC" strokeWidth="2.5" />
+        <rect x="6" y="72" width="84" height="22" rx="4" fill="#F6BD23" stroke="#FFF8EC" strokeWidth="2.5" />
+        <rect x="12" y="48" width="96" height="22" rx="4" fill="#EB4A1B" stroke="#FFF8EC" strokeWidth="2.5" />
+        <rect x="4" y="24" width="84" height="22" rx="4" fill="#FCE28B" stroke="#FFF8EC" strokeWidth="2.5" />
+        <rect x="18" y="0" width="76" height="22" rx="4" fill="#F6BD23" stroke="#FFF8EC" strokeWidth="2.5" />
+        <line x1="36" y1="72" x2="36" y2="94" stroke="#1B1613" strokeWidth="2" opacity="0.4" />
+        <line x1="62" y1="72" x2="62" y2="94" stroke="#1B1613" strokeWidth="2" opacity="0.4" />
+        <line x1="48" y1="24" x2="48" y2="46" stroke="#1B1613" strokeWidth="2" opacity="0.4" />
+      </g>
+
+      {/* Tilted UNO-inspired game cards */}
+      <g transform="translate(52, 302) rotate(-14)">
+        <rect x="0" y="0" width="72" height="104" rx="12" fill="#EB4A1B" stroke="#FFF8EC" strokeWidth="4" />
+        <ellipse cx="36" cy="52" rx="22" ry="34" transform="rotate(18 36 52)" fill="#F6BD23" />
+        <text x="36" y="61" textAnchor="middle" fill="#1B1613" fontFamily="Archivo Black, sans-serif" fontSize="26">
+          4
+        </text>
+      </g>
+      <g transform="translate(96, 294) rotate(8)">
+        <rect x="0" y="0" width="72" height="104" rx="12" fill="#F6BD23" stroke="#FFF8EC" strokeWidth="4" />
+        <ellipse cx="36" cy="52" rx="22" ry="34" transform="rotate(-16 36 52)" fill="#FFF8EC" />
+        <text x="36" y="59" textAnchor="middle" fill="#EB4A1B" fontFamily="Permanent Marker, cursive" fontSize="22">
+          AM
+        </text>
+      </g>
+
+      {/* Steaming Kulhad Chai cup */}
+      <g transform="translate(222, 312)">
+        {/* Steam lines */}
+        <path d="M22 -6C15 -18 29 -24 23 -36" stroke="#FFF8EC" strokeWidth="4" strokeLinecap="round" />
+        <path d="M46 -2C39 -15 53 -22 47 -34" stroke="#F6BD23" strokeWidth="4" strokeLinecap="round" />
+        <path d="M68 -6C62 -17 75 -24 70 -35" stroke="#EB4A1B" strokeWidth="3.5" strokeLinecap="round" />
+        {/* Clay cup body */}
+        <path
+          d="M8 10H82L70 96C69 102 64 106 58 106H32C26 106 21 102 20 96L8 10Z"
+          fill="#EB4A1B"
+          stroke="#FFF8EC"
+          strokeWidth="4"
+          strokeLinejoin="round"
+        />
+        <ellipse cx="45" cy="10" rx="37" ry="10" fill="#FCE28B" stroke="#FFF8EC" strokeWidth="3.5" />
+        <ellipse cx="45" cy="10" rx="26" ry="5.5" fill="#1B1613" opacity="0.55" />
+        <path d="M16 42H74" stroke="#F6BD23" strokeWidth="3.5" strokeDasharray="6 5" />
+        <path d="M20 72H70" stroke="#FFF8EC" strokeWidth="3" opacity="0.7" />
+      </g>
+
+      {/* Bottom tagline bar */}
+      <rect x="28" y="428" width="304" height="34" rx="17" fill="#F6BD23" />
+      <text
+        x="180"
+        y="451"
+        textAnchor="middle"
+        fill="#1B1613"
+        fontFamily="Plus Jakarta Sans, sans-serif"
+        fontWeight="800"
+        fontSize="13"
+        letterSpacing="1.4"
+      >
+        CHAI • SHAKES • UNO • JENGA
+      </text>
+    </svg>
+  );
+}
+
+/** Bold neo-pop inline artwork for companion arched menu cards. */
+export type MenuArtKey =
+  | 'cheesy-momos'
+  | 'tandoori-momos'
+  | 'paneer-momos'
+  | 'peri-fries'
+  | 'fast-food'
+  | 'kulhad-chai'
+  | 'healthy-salads';
+
+export function MenuCardArtwork({ variant }: { variant: MenuArtKey }) {
+  switch (variant) {
+    case 'cheesy-momos':
+      return (
+        <svg viewBox="0 0 280 280" className="w-full h-full block" aria-hidden="true">
+          <rect width="280" height="280" fill="#F6BD23" />
+          <circle cx="140" cy="158" r="96" fill="#FFF8EC" stroke="#1B1613" strokeWidth="5" />
+          {/* Three plump momos covered in melted cheese */}
+          <path d="M68 158C68 126 102 112 126 130C140 140 140 164 122 174C100 186 68 180 68 158Z" fill="#FFF8EC" stroke="#1B1613" strokeWidth="4.5" />
+          <path d="M150 132C176 112 212 128 212 158C212 182 178 186 156 174C138 164 138 142 150 132Z" fill="#FFF8EC" stroke="#1B1613" strokeWidth="4.5" />
+          <path d="M98 186C98 150 182 150 182 186C182 212 98 212 98 186Z" fill="#FFF8EC" stroke="#1B1613" strokeWidth="4.5" />
+          {/* Melted cheese drizzle */}
+          <path
+            d="M84 146C106 130 172 130 196 146C198 156 184 156 178 172C174 182 162 178 158 164C152 150 142 188 128 188C114 188 110 156 98 164C88 170 80 158 84 146Z"
+            fill="#FCE28B"
+            stroke="#1B1613"
+            strokeWidth="4"
+            strokeLinejoin="round"
+          />
+          <circle cx="116" cy="112" r="5" fill="#EB4A1B" />
+          <circle cx="164" cy="108" r="4" fill="#EB4A1B" />
+          <path d="M126 98C122 86 132 82 128 70" stroke="#1B1613" strokeWidth="4" strokeLinecap="round" />
+          <path d="M152 98C148 86 158 82 154 70" stroke="#EB4A1B" strokeWidth="4" strokeLinecap="round" />
+        </svg>
+      );
+    case 'tandoori-momos':
+      return (
+        <svg viewBox="0 0 280 280" className="w-full h-full block" aria-hidden="true">
+          <rect width="280" height="280" fill="#EB4A1B" />
+          <circle cx="140" cy="158" r="96" fill="#1B1613" stroke="#FFF8EC" strokeWidth="5" />
+          {/* Smoky flames */}
+          <path d="M98 112C102 90 120 82 124 66C136 82 136 96 144 104C150 86 164 78 166 64C182 82 186 104 176 122H98Z" fill="#F6BD23" stroke="#FFF8EC" strokeWidth="3" strokeLinejoin="round" />
+          {/* Smoky charred momos */}
+          <ellipse cx="104" cy="164" rx="34" ry="26" fill="#EB4A1B" stroke="#FFF8EC" strokeWidth="4.5" />
+          <ellipse cx="176" cy="164" rx="34" ry="26" fill="#EB4A1B" stroke="#FFF8EC" strokeWidth="4.5" />
+          <ellipse cx="140" cy="186" rx="40" ry="28" fill="#EB4A1B" stroke="#FFF8EC" strokeWidth="4.5" />
+          {/* Char marks */}
+          <path d="M120 176L134 186M148 176L160 186M94 156L108 164M168 156L182 164" stroke="#1B1613" strokeWidth="4.5" strokeLinecap="round" />
+          <circle cx="140" cy="134" r="6" fill="#FCE28B" />
+        </svg>
+      );
+    case 'paneer-momos':
+      return (
+        <svg viewBox="0 0 280 280" className="w-full h-full block" aria-hidden="true">
+          <rect width="280" height="280" fill="#FCE28B" />
+          <circle cx="140" cy="158" r="96" fill="#FFF8EC" stroke="#1B1613" strokeWidth="5" />
+          {/* Leaf green badge */}
+          <rect x="192" y="64" width="32" height="32" rx="6" fill="#FFF8EC" stroke="#1B1613" strokeWidth="3.5" />
+          <circle cx="208" cy="80" r="8" fill="#2E7D32" />
+          {/* Dumpling basket */}
+          <path d="M68 164H212L198 206H82L68 164Z" fill="#F6BD23" stroke="#1B1613" strokeWidth="4.5" strokeLinejoin="round" />
+          <path d="M84 162C84 128 136 122 140 162" fill="#FFF8EC" stroke="#1B1613" strokeWidth="4.5" />
+          <path d="M140 162C144 122 196 128 196 162" fill="#FFF8EC" stroke="#1B1613" strokeWidth="4.5" />
+          <path d="M110 156C110 120 170 120 170 156" fill="#FFF8EC" stroke="#1B1613" strokeWidth="4.5" />
+          {/* Green chutney side dots */}
+          <circle cx="128" cy="134" r="4" fill="#2E7D32" />
+          <circle cx="150" cy="138" r="4" fill="#EB4A1B" />
+          <path d="M120 108C116 94 128 88 124 76" stroke="#1B1613" strokeWidth="4" strokeLinecap="round" />
+          <path d="M148 108C144 94 156 88 152 76" stroke="#2E7D32" strokeWidth="4" strokeLinecap="round" />
+        </svg>
+      );
+    case 'peri-fries':
+      return (
+        <svg viewBox="0 0 280 280" className="w-full h-full block" aria-hidden="true">
+          <rect width="280" height="280" fill="#FCE28B" />
+          {/* Fries sticking out */}
+          <g stroke="#1B1613" strokeWidth="4" strokeLinejoin="round">
+            <rect x="86" y="76" width="22" height="90" rx="6" transform="rotate(-10 86 76)" fill="#F6BD23" />
+            <rect x="112" y="60" width="22" height="104" rx="6" transform="rotate(-3 112 60)" fill="#F6BD23" />
+            <rect x="138" y="66" width="22" height="98" rx="6" transform="rotate(4 138 66)" fill="#F6BD23" />
+            <rect x="164" y="80" width="22" height="88" rx="6" transform="rotate(12 164 80)" fill="#F6BD23" />
+          </g>
+          {/* Red carton */}
+          <path d="M74 142C96 154 184 154 206 142L190 232H90L74 142Z" fill="#EB4A1B" stroke="#1B1613" strokeWidth="5" strokeLinejoin="round" />
+          <circle cx="140" cy="188" r="22" fill="#FFF8EC" stroke="#1B1613" strokeWidth="4" />
+          <path d="M140 174L144 184L154 188L144 192L140 202L136 192L126 188L136 184L140 174Z" fill="#F6BD23" />
+          {/* Peri peri spice sparks */}
+          <circle cx="72" cy="96" r="5" fill="#EB4A1B" />
+          <circle cx="210" cy="108" r="5" fill="#EB4A1B" />
+          <circle cx="198" cy="70" r="4" fill="#1B1613" />
+        </svg>
+      );
+    case 'fast-food':
+      return (
+        <svg viewBox="0 0 280 280" className="w-full h-full block" aria-hidden="true">
+          <rect width="280" height="280" fill="#1B1613" />
+          {/* Pizza slice */}
+          <path d="M140 62L222 198C168 220 112 220 58 198L140 62Z" fill="#F6BD23" stroke="#FFF8EC" strokeWidth="5" strokeLinejoin="round" />
+          <path d="M58 198C112 224 168 224 222 198L212 180C166 202 114 202 68 180L58 198Z" fill="#EB4A1B" stroke="#FFF8EC" strokeWidth="4" strokeLinejoin="round" />
+          {/* Cheese & toppings */}
+          <circle cx="136" cy="132" r="14" fill="#EB4A1B" stroke="#1B1613" strokeWidth="3.5" />
+          <circle cx="108" cy="166" r="12" fill="#EB4A1B" stroke="#1B1613" strokeWidth="3.5" />
+          <circle cx="168" cy="162" r="13" fill="#EB4A1B" stroke="#1B1613" strokeWidth="3.5" />
+          <circle cx="144" cy="104" r="6" fill="#FFF8EC" />
+          <circle cx="122" cy="150" r="5" fill="#FFF8EC" />
+          {/* Steam/sparkle accent */}
+          <path d="M76 86L81 98L93 103L81 108L76 120L71 108L59 103L71 98L76 86Z" fill="#F6BD23" />
+        </svg>
+      );
+    case 'kulhad-chai':
+      return (
+        <svg viewBox="0 0 280 280" className="w-full h-full block" aria-hidden="true">
+          <rect width="280" height="280" fill="#FCE28B" />
+          <circle cx="140" cy="166" r="94" fill="#FFF8EC" stroke="#1B1613" strokeWidth="5" />
+          {/* Steam swirls */}
+          <path d="M116 108C108 92 126 84 118 68" stroke="#1B1613" strokeWidth="4.5" strokeLinecap="round" />
+          <path d="M142 104C134 86 154 78 144 62" stroke="#EB4A1B" strokeWidth="4.5" strokeLinecap="round" />
+          <path d="M168 108C160 92 178 84 170 68" stroke="#1B1613" strokeWidth="4.5" strokeLinecap="round" />
+          {/* Terracotta kulhad cup */}
+          <path d="M90 124H190L174 222C173 228 168 232 162 232H118C112 232 107 228 106 222L90 124Z" fill="#EB4A1B" stroke="#1B1613" strokeWidth="5" strokeLinejoin="round" />
+          <ellipse cx="140" cy="124" rx="50" ry="13" fill="#F6BD23" stroke="#1B1613" strokeWidth="4.5" />
+          <ellipse cx="140" cy="124" rx="36" ry="7" fill="#1B1613" opacity="0.45" />
+          <path d="M99 162H181" stroke="#FCE28B" strokeWidth="4" strokeDasharray="8 6" />
+          <path d="M104 196H176" stroke="#1B1613" strokeWidth="3.5" opacity="0.6" />
+        </svg>
+      );
+    case 'healthy-salads':
+      return (
+        <svg viewBox="0 0 280 280" className="w-full h-full block" aria-hidden="true">
+          <rect width="280" height="280" fill="#FFF8EC" />
+          {/* Fresh green & cheddar salad bowl */}
+          <path d="M62 156H218C218 206 184 234 140 234C96 234 62 206 62 156Z" fill="#F6BD23" stroke="#1B1613" strokeWidth="5" strokeLinejoin="round" />
+          {/* Leaves & veggies */}
+          <circle cx="102" cy="138" r="26" fill="#2E7D32" stroke="#1B1613" strokeWidth="4" />
+          <circle cx="144" cy="122" r="28" fill="#43A047" stroke="#1B1613" strokeWidth="4" />
+          <circle cx="182" cy="138" r="24" fill="#2E7D32" stroke="#1B1613" strokeWidth="4" />
+          <circle cx="122" cy="146" r="14" fill="#EB4A1B" stroke="#1B1613" strokeWidth="3.5" />
+          <circle cx="164" cy="146" r="12" fill="#FCE28B" stroke="#1B1613" strokeWidth="3.5" />
+          {/* Sandwich triangle tucked beside */}
+          <path d="M150 96L212 96L182 146Z" fill="#FFF8EC" stroke="#1B1613" strokeWidth="4" strokeLinejoin="round" />
+          <circle cx="72" cy="96" r="6" fill="#2E7D32" />
+          <circle cx="218" cy="128" r="5" fill="#F6BD23" />
+        </svg>
+      );
+  }
 }
 
 interface ResilientImageProps {
