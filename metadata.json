@@ -1,0 +1,6 @@
+{
+  "name": "Cheezaz Cafe",
+  "description": "Govindpuri's happiest hangout spot — cheesy Italian & Chinese plates, hot Veg Steam Momos, fresh coffee, a graffiti wall, and weekly jam sessions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
