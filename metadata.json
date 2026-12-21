@@ -1,6 +1,6 @@
 {
   "name": "Cheezaz Cafe",
-  "description": "Sarita Vihar's late-night hangout cafe open daily 10:30 AM – 4:00 AM. Creamy Chicken Malai Momos, cheesy momos, peri peri fries, pizzas, burgers, kulhad chai, thick shakes, UNO & Jenga.",
+  "description": "Govindpuri's happiest hangout spot — cheesy Italian & Chinese plates, hot Veg Steam Momos, fresh coffee, a graffiti wall, and weekly jam sessions.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
